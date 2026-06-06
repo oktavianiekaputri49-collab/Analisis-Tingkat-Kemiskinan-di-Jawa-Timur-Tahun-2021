@@ -1,0 +1,89 @@
+📊 Analisis Tingkat Kemiskinan di Jawa Timur Tahun 2021
+Deskripsi Project:
+Project ini menyajikan analisis tingkat kemiskinan kabupaten/kota di Jawa Timur tahun 2021 berdasarkan data Badan Pusat Statistik (BPS). Analisis dilakukan untuk mengetahui kondisi kemiskinan antar wilayah, membandingkan persentase kemiskinan setiap daerah, serta mengidentifikasi kabupaten/kota dengan tingkat kemiskinan tertinggi dan terendah.
+Visualisasi data disajikan dalam bentuk tabel dan grafik sehingga memudahkan proses interpretasi dan pengambilan kesimpulan.
+
+Tujuan Project:
+Menganalisis tingkat kemiskinan di Jawa Timur tahun 2021.
+Membandingkan persentase kemiskinan antar kabupaten/kota.
+Mengidentifikasi daerah dengan tingkat kemiskinan tertinggi dan terendah.
+Menyajikan informasi dalam bentuk visual yang mudah dipahami.
+Melatih kemampuan analisis dan presentasi data menggunakan Microsoft Excel dan PowerPoint.
+
+Tools yang Digunakan:
+Microsoft Excel
+Microsoft PowerPoint
+Statistik Deskriptif
+Data Visualization
+
+Dataset
+Sumber Data:
+Badan Pusat Statistik (BPS) Jawa Timur Tahun 2021
+
+Variabel yang digunakan:
+Kabupaten/Kota
+Persentase Kemiskinan (%)
+Ranking Daerah
+Rata-rata Kemiskinan
+Nilai Tertinggi
+Nilai Terendah
+
+Metode Analisis
+Metode yang digunakan dalam project ini meliputi:
+Statistik deskriptif
+Pengurutan data (sorting)
+Ranking data
+Analisis nilai tertinggi dan terendah
+Perhitungan rata-rata
+Visualisasi data menggunakan grafik batang
+Interpretasi hasil analisis
+Tahapan Pengolahan Data
+Mengumpulkan data kemiskinan dari BPS Jawa Timur.
+Menginput dan mengolah data menggunakan Microsoft Excel.
+Mengurutkan data berdasarkan persentase kemiskinan.
+Menentukan ranking setiap kabupaten/kota.
+Menghitung rata-rata tingkat kemiskinan.
+Membuat grafik 5 daerah dengan tingkat kemiskinan tertinggi.
+Membuat grafik 5 daerah dengan tingkat kemiskinan terendah.
+Menyusun hasil analisis dalam bentuk presentasi PowerPoint.
+
+Hasil Analisis:
+5 Kabupaten/Kota dengan Tingkat Kemiskinan Tertinggi
+Ranking	Kabupaten/Kota	Persentase (%)
+1	Sampang	23,76
+2	Bangkalan	21,57
+3	Sumenep	20,51
+4	Probolinggo	18,91
+5	Tuban	16,31
+5 Kabupaten/Kota dengan Tingkat Kemiskinan Terendah
+Ranking	Kabupaten/Kota	Persentase (%)
+34	Sidoarjo	5,93
+35	Surabaya	5,23
+36	Kota Madiun	5,09
+37	Kota Malang	4,62
+38	Kota Batu	4,09
+Temuan Utama:
+Kabupaten Sampang memiliki tingkat kemiskinan tertinggi di Jawa Timur tahun 2021.
+Kabupaten Bangkalan dan Sumenep juga menunjukkan tingkat kemiskinan yang relatif tinggi.
+Kota Batu memiliki tingkat kemiskinan terendah dibandingkan seluruh kabupaten/kota di Jawa Timur.
+Kota Malang dan Kota Madiun termasuk daerah dengan tingkat kemiskinan yang rendah.
+Rata-rata tingkat kemiskinan Jawa Timur tahun 2021 sebesar 11,32%.
+Terdapat kesenjangan yang cukup besar antara daerah dengan tingkat kemiskinan tertinggi dan terendah.
+
+Kesimpulan:
+Hasil analisis menunjukkan bahwa tingkat kemiskinan di Jawa Timur tahun 2021 masih belum merata antar wilayah. Beberapa daerah di wilayah Madura, seperti Sampang, Bangkalan, dan Sumenep, memiliki tingkat kemiskinan yang jauh lebih tinggi dibandingkan daerah lainnya. Sementara itu, kota-kota besar seperti Batu, Malang, dan Surabaya memiliki tingkat kemiskinan yang relatif rendah. Kondisi ini menunjukkan pentingnya pemerataan pembangunan dan peningkatan kesejahteraan masyarakat di seluruh wilayah Jawa Timur.
+
+Skill yang Dipelajari:
+Data Analysis
+Data Visualization
+Statistik Deskriptif
+Microsoft Excel
+Microsoft PowerPoint
+Ranking Analysis
+Interpretasi Data
+Presentasi Data
+
+Author:
+Oktaviani Eka Putri
+
+#Data Analysis #Statistics #Microsoft Excel #Microsoft PowerPoint #BPS Kemiskinan Jawa Timur #Data Visualization #Portfolio Project
